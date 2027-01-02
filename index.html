@@ -4,14 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mini Shop</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Mini Shop</h1>
-        <p>Shop simulation: products, user's account, payments.</p>
+        <nav class="site-nav">
+            <span>Products</span>
+            <span>Cart (0)</span>
+            <span>Account: Guest</span>
+        </nav>
     </header>
-    <main>
-        <p>Initial products will be soon here.</p>
+
+    <main class="container">
+        <h2>Product Catalog</h2>
+        <section class="product-grid">
+            <article class="product-card">
+                <h3>Wireless Headphones</h3>
+                <p>Lightweight Bluetooth headphones with 24h battery life.</p>
+                <p class="price">$59.99</p>
+                <button type="button">Add to cart</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Mechanical Keyboard</h3>
+                <p>Compact tactile keyboard ideal for coding and daily work.</p>
+                <p class="price">$89.00</p>
+                <button type="button">Add to cart</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Ceramic Mug</h3>
+                <p>350 ml matte mug for coffee or tea.</p>
+                <p class="price">$14.50</p>
+                <button type="button">Add to cart</button>
+            </article>
+        </section>
     </main>
 </body>
 </html>
